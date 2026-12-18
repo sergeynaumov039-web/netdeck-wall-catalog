@@ -1,26 +1,16 @@
 {
   "version": "1.1",
-  "updated_at": "2026-12-18",
   "wallpapers": [
     {
       "id": "me_normandy_sr2",
-      "title": "SSV Normandy SR-2 Orbit",
+      "title": "SSV Normandy SR-2, Mass Effect, Space, Citadel",
       "category": "Mass Effect",
-      "tags": ["mass effect", "normandy", "sr2", "spaceship", "n7", "shepard", "sci-fi"],
-      "preview_url": "https://githubusercontent.com",
-      "video_url": "https://githubusercontent.com",
+      "tags": ["mass effect", "normandy", "sr2", "shepard", "n7", "space"],
+      "video_url": "https://github.com",
+      "size_mb": 24.5,
       "resolution": "1920x1080",
-      "fps": 60
-    },
-    {
-      "id": "cp_night_city_rain",
-      "title": "Night City Rainy Alley",
-      "category": "Cyberpunk",
-      "tags": ["cyberpunk", "cyberpunk 2077", "night city", "rain", "neon", "v", "johnny"],
-      "preview_url": "https://githubusercontent.com",
-      "video_url": "https://githubusercontent.com",
-      "resolution": "2560x1440",
-      "fps": 60
+      "fps": 60,
+      "duration": "0:15"
     }
   ]
 }
